@@ -161,3 +161,15 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem)}
   background: #cc0000;
   border-color: #cc0000;
 }
+
+.social-link.telegram-link {
+  color: #fff;
+  background: #0088CC;
+  border-color: #0088CC;
+}
+
+.social-link.telegram-link:hover {
+  color: #fff;
+  background: #0077B5;
+  border-color: #0077B5;
+}
