@@ -65,3 +65,99 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem)}
 
 /* 404 page */
 .nf .container{text-align:center;padding:64px 0}.nf img{margin:0 auto 20px;border-radius:50%;border:3px solid var(--cyan);width:80px;height:80px}.nf .lead{margin:0 auto 24px}
+
+/* Footer social media links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #31415C;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.social-link svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-link:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+.social-link:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+/* Footer social media links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border: 1px solid #31415C;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.social-link svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.social-link:hover {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+.social-link:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+
+/* Official social media brand colors */
+.social-link.facebook-link {
+  color: #fff;
+  background: #1877F2;
+  border-color: #1877F2;
+}
+
+.social-link.facebook-link:hover {
+  color: #fff;
+  background: #0d65d9;
+  border-color: #0d65d9;
+}
+
+.social-link.youtube-link {
+  color: #fff;
+  background: #FF0000;
+  border-color: #FF0000;
+}
+
+.social-link.youtube-link:hover {
+  color: #fff;
+  background: #cc0000;
+  border-color: #cc0000;
+}
