@@ -14,3 +14,10 @@ server.pid
 *.eml
 /dist/
 .cache
+
+# Website development
+node_modules/
+.DS_Store
+.wrangler/
+*.zip
+index.html.pre-audit-backup

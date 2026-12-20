@@ -1,0 +1,5 @@
+/* Khmer script needs more line height and no letter-spacing. JS sets <html lang="km">. */
+html[lang="km"] body{font-family:"Noto Sans Khmer",Inter,system-ui,sans-serif;line-height:1.95}
+html[lang="km"] h1,html[lang="km"] h2,html[lang="km"] h3{line-height:1.6;letter-spacing:0}
+html[lang="km"] .eyebrow,html[lang="km"] .tag{letter-spacing:0;text-transform:none}
+html[lang="km"] .menu a{font-size:.9rem}

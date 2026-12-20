@@ -1,0 +1,10 @@
+/* Mobile-first: base styles are for phones (360px). These add layout as screens grow. */
+@media (min-width:600px){.grid.g2,.grid.g4{grid-template-columns:repeat(2,1fr)}.grid.g3{grid-template-columns:repeat(2,1fr)}.fgrid{grid-template-columns:2fr 1fr 1fr}}
+@media (min-width:768px){.two{grid-template-columns:1fr 1fr;align-items:start}.section{padding:80px 0}}
+@media (min-width:1024px){
+ .burger{display:none}
+ .menu{display:flex}.menu.open{position:static;padding:0;border:0}
+ .nav .btn{display:inline-flex}
+ .grid.g4{grid-template-columns:repeat(4,1fr)}.grid.g3{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1440px){:root{--max:1240px}}
